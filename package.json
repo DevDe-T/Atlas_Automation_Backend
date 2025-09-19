@@ -1,0 +1,22 @@
+{
+  "name": "youtube-automation",
+  "version": "1.0.0",
+  "description": "puppeteer",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "puppeteer": "^24.22.0",
+    "puppeteer-core": "^24.22.0"
+  },
+  "pkg": {
+    "scripts": "server.js",
+    "assets": [
+      "node_modules/puppeteer/.local-chromium/**/*"
+    ]
+  }
+}
